@@ -1,0 +1,387 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "1. Scaffold project file structure and constants": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298695413
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299163803
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299179728
+      }
+    ],
+    "2. Build the complete HTML widget structure in `index.html`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298696940
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299189139
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299210679
+      }
+    ],
+    "3.1 Write CSS custom properties (design tokens) and global base styles": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298697948
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298719858
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298887549
+      }
+    ],
+    "3.2 Implement CSS Grid layout for `<main>` and widget card styles": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298698039
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298896717
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298983230
+      }
+    ],
+    "3.3 Add Flexbox styles for within-widget controls and task/link items": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298698138
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298999590
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299109500
+      }
+    ],
+    "4.1 Write the Constants & Configuration section and Storage Utilities": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298698240
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298897308
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298983052
+      }
+    ],
+    "5.1 Implement pure Greeting helper functions": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298698461
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299000679
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299110824
+      }
+    ],
+    "5.3 Implement `updateGreeting()` and `initGreeting()`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298698612
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299249131
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299409571
+      }
+    ],
+    "6.1 Implement timer state, pure display function, and `renderTimer()`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298698723
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299251268
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299410137
+      }
+    ],
+    "6.3 Implement `startTimer()`, `stopTimer()`, `resetTimer()`, and `initTimer()`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298698843
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299420813
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299575092
+      }
+    ],
+    "7. Checkpoint — verify structural integration": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298698977
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299905393
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299944208
+      }
+    ],
+    "8.1 Implement `tasksState`, `saveTasks()`, and `renderTasks()`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298699105
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299252688
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299411149
+      }
+    ],
+    "8.2 Implement `addTask(description)` and the todo form submit handler": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298699214
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299422777
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299576685
+      }
+    ],
+    "8.4 Implement `toggleTask(id)` and `deleteTask(id)`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298699313
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299588014
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299721385
+      }
+    ],
+    "8.6 Implement inline edit: `startInlineEdit()`, `commitInlineEdit()`, `cancelInlineEdit()`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298699421
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299590206
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299722328
+      }
+    ],
+    "8.8 Attach event delegation listeners and implement `initTodoList()`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298699542
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299732887
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299830821
+      }
+    ],
+    "9.1 Implement `linksState`, `saveLinks()`, `renderLinks()`, and `deleteLink(id)`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298699662
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299253197
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299412585
+      }
+    ],
+    "9.2 Implement `addLink(label, url)`, form submit handler, event delegation, and `initQuickLinks()`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298699795
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299424519
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299577165
+      }
+    ],
+    "10. Implement Bootstrap section in `js/app.js`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298699913
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299840829
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299897429
+      }
+    ],
+    "11. Final checkpoint — integration and cross-widget verification": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298700184
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299906453
+      },
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299945184
+      }
+    ],
+    "4. Implement Storage Utilities section in `js/app.js`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784298983402
+      }
+    ],
+    "3. Implement CSS design tokens, global resets, and grid layout in `css/style.css`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299109624
+      }
+    ],
+    "5. Implement Greeting Widget in `js/app.js`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299409797
+      }
+    ],
+    "6. Implement Focus Timer Widget in `js/app.js`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299576315
+      }
+    ],
+    "9. Implement Quick Links Widget in `js/app.js`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299577589
+      }
+    ],
+    "8. Implement Todo List Widget in `js/app.js`": [
+      {
+        "executionId": "74e085af-82d6-4546-91e3-5423abd9998b",
+        "chatSessionId": "sess_67502d1b-815d-4714-85d1-7d9892797dd9",
+        "timestamp": 1784299831298
+      }
+    ]
+  }
+}
