@@ -339,6 +339,14 @@ section::before {
   display: flex;
   gap: 0.5rem;
   margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* Prevent the Add button from being squeezed or clipped */
+#todo-form button[type="submit"],
+#links-form button[type="submit"] {
+  flex-shrink: 0;
+  white-space: nowrap;
 }
 
 #todo-list {
